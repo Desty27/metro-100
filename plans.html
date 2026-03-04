@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plans & Layouts | Metro 100 Acres</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-header {
+            margin-top: 100px;
+            padding: 4rem 0;
+            text-align: center;
+            background: var(--color-bg-light);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .tabs-container {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin: 3rem 0;
+            flex-wrap: wrap;
+        }
+
+        .tab-btn {
+            padding: 1rem 2rem;
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: #fff;
+            font-family: var(--font-body);
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition-normal);
+            border-radius: 4px;
+        }
+
+        .tab-btn.active,
+        .tab-btn:hover {
+            border-color: var(--color-primary-gold);
+            color: var(--color-primary-gold);
+            background: rgba(212, 175, 55, 0.05);
+        }
+
+        .tab-content {
+            display: none;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.4s ease, transform 0.4s ease;
+        }
+
+        .tab-content.active {
+            display: block;
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .plan-display {
+            text-align: center;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .plan-display h3 {
+            margin-bottom: 2rem;
+            color: var(--color-primary-gold);
+        }
+
+        .plan-wrapper {
+            background: var(--color-bg-card);
+            padding: 2rem;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            margin-bottom: 2rem;
+        }
+
+        .plan-wrapper img {
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+            transition: transform var(--transition-slow);
+        }
+
+        .plan-wrapper img:hover {
+            transform: scale(1.02);
+            cursor: zoom-in;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header class="scrolled">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Metro 100 Acres</a>
+            <button class="menu-toggle">☰</button>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html#overview">Overview</a></li>
+                    <li><a href="index.html#configurations">Properties</a></li>
+                    <li><a href="index.html#amenities">Amenities</a></li>
+                    <li><a href="index.html#gallery">Gallery</a></li>
+                    <li><a href="plans.html" class="text-gold"
+                            style="border-bottom: 1px solid var(--color-primary-gold);">Floor & Master Plans</a></li>
+                    <li><a href="index.html#location">Location</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container animate-on-scroll">
+            <h1>Layouts & Plans</h1>
+            <p>Explore the intricate details, master plan, and connectivity maps for Metro 100 Acres.</p>
+        </div>
+    </div>
+
+    <!-- Plans Content -->
+    <section class="section-padding">
+        <div class="container">
+
+            <div class="tabs-container animate-on-scroll">
+                <button class="tab-btn active" data-tab="master">Master Plan</button>
+                <button class="tab-btn" data-tab="floor">Floor Plans</button>
+                <button class="tab-btn" data-tab="location">Location Map</button>
+            </div>
+
+            <!-- Master Plan -->
+            <div id="master" class="tab-content active plan-display">
+                <h3>7.2 Acres Community Layout</h3>
+                <p style="margin-bottom: 2rem;">A carefully mapped out community integrating nature, luxury residences,
+                    and state-of-the-art facilities.</p>
+                <div class="plan-wrapper">
+                    <img src="assets/images/master_plan.png" alt="Metro 100 Acres Master Plan">
+                </div>
+            </div>
+
+            <!-- Floor Plans -->
+            <div id="floor" class="tab-content plan-display">
+                <h3>Luxury Villa Specifications (3 & 4 BHK)</h3>
+                <p style="margin-bottom: 2rem;">Designed for maximum space utility, natural light, and premium European
+                    aesthetics.</p>
+                <div class="plan-wrapper">
+                    <img src="assets/images/floor_plan_villa.png" alt="3 & 4 BHK Villa Floor Plan">
+                </div>
+            </div>
+
+            <!-- Location Map -->
+            <div id="location" class="tab-content plan-display">
+                <h3>Strategic Connectivity</h3>
+                <p style="margin-bottom: 2rem;">Positioned perfectly near the NISER Institutional corridor.</p>
+                <div class="plan-wrapper">
+                    <img src="assets/images/location_plan.png" alt="Metro 100 Acres Location Map">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer id="contact" class="site-footer">
+        <div class="container footer-content">
+            <div class="footer-brand animate-on-scroll">
+                <h3 class="logo">Metro 100 Acres</h3>
+                <p>The Future Hub of South Bhubaneswar.</p>
+                <div class="rera-badge">
+                    <strong>RERA Approved</strong><br>
+                    <span>RP/19/2018/00016</span> | <span>RP/19/2021/00415</span>
+                </div>
+            </div>
+
+            <div class="footer-contact animate-on-scroll" style="transition-delay: 0.1s;">
+                <h4>Contact Us</h4>
+                <ul class="contact-methods">
+                    <li><span class="icon">📞</span> +91 9078089802</li>
+                    <li><span class="icon">📞</span> +91 90400 91321</li>
+                    <li><span class="icon">✉️</span> <a
+                            href="mailto:100acres@metrobuildersorissa.com">100acres@metrobuildersorissa.com</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-cta animate-on-scroll" style="transition-delay: 0.2s;">
+                <h4>Ready to move?</h4>
+                <p>Experience the luxury firsthand. Book your visit or get the brochure.</p>
+                <div class="cta-buttons">
+                    <a href="#" class="btn btn-solid btn-sm">Download Brochure</a>
+                    <a href="index.html#contact" class="btn btn-sm">Site Visit</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2024 Metro Garden Estate Pvt. Ltd. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Tab functionality for plans.html
+        document.addEventListener('DOMContentLoaded', () => {
+            const tabBtns = document.querySelectorAll('.tab-btn');
+            const tabContents = document.querySelectorAll('.tab-content');
+
+            tabBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Remove active from all
+                    tabBtns.forEach(b => b.classList.remove('active'));
+                    tabContents.forEach(c => c.classList.remove('active'));
+
+                    // Add active to clicked
+                    btn.classList.add('active');
+                    const tabId = btn.getAttribute('data-tab');
+
+                    // Small timeout ensures transition effect triggers based on display:block computation
+                    setTimeout(() => {
+                        document.getElementById(tabId).classList.add('active');
+                    }, 10);
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
